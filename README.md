@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Mohan Sai. I build AI agents that show their proof and ask before they act. AI, frontend and backend. Studying AI at IIT Bombay.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.png">
+  <img src="assets/profile-light.png" alt="Mohan Sai. I build AI agents that show their proof and ask before they act. AI, frontend and backend. Studying AI at IIT Bombay.">
 </picture>
 
 I build AI agents and the web apps around them, frontend and backend. I'm studying for an e-PG Diploma at IIT Bombay (AI major, Computer Science minor), and I work as a developer on Oracle NetSuite.
