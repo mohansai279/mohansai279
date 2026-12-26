@@ -39,12 +39,12 @@ Reads a resume, scores matching jobs, and drafts a tailored resume and cover let
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/flowos.jpg" alt="FlowOS: an error linked to the exact line of code and the commit behind it">
+<a href="https://github.com/mohansai279/flowos"><img src="assets/flowos.jpg" alt="FlowOS: an error linked to the exact line of code and the commit behind it"></a>
 
-### FlowOS
+### [FlowOS](https://github.com/mohansai279/flowos)
 A developer workspace that links each task to its code, commits, docs and errors. Automation suggests changes and waits for a yes.
 
-**Status:** working app with API and security tests. Code is private for now.
+**Status:** working app with API and security tests. [Watch the full explanation](https://youtu.be/5GL9iZ2Oj3M) (47 min).
 
 `React` `Node.js` `PostgreSQL` `WebSockets` `Docker`
 
